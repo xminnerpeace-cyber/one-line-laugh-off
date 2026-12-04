@@ -1,5 +1,5 @@
 # The One-Line Laugh-Off — one funny line, short enough to read in one breath
-line = "I told my wallet a joke, it laughed so hard it opened itself and my money fell out."
+line = "I told my wallet a joke and it laughed so hard my money fell out."
 import os
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
